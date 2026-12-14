@@ -19,6 +19,6 @@ for i in items[:6]:
         th = base64.b64encode(buf.getvalue()).decode()
     top.append({k: i[k] for k in ("cat", "name", "views", "hours", "user", "url")} | {"thumb": th})
 json.dump({"at": b["at"], "note": b.get("note", ""), "total": b.get("total", len(items)), "top": top,
-           "page": "https://claude.ai/artifact/XkJo6fizBqhw5wG3zRRoEL"},
+           "page": "https://claude.ai/artifact/Tys8y27nFqRJyHVpCoenXB"},
           open(out, "w"), ensure_ascii=False)
 print(out, os.path.getsize(out), "bytes")
